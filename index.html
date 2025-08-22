@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>ZemZem Regitration Form</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <h1>ZemZem Regitration Form</h1>
+        <p>please fill out the required infos</p>
+        <form action="whereitsgoin" method="post">
+            <fieldset>
+                <label for="fname">Type Your First Name:
+                    <input name="fname" required id="fname" type="text" autofocus>
+                </label>
+                <label for="lname">Type Your last Name:
+                    <input name="lname" required id="lname" type="text">
+                </label>
+                <label for="phone">Type Your Phone Number:
+                    <input name="phone" required id="phone" type="tel">
+                </label>
+                <label for="email">Type Your Email:
+                    <input name="email" required id="email" type="email">
+                </label>
+                <label for="password">Create A New Password:
+                    <input name="password" required id="password" type="password" pattern="[a-z0-5]{8,}">
+                </label>
+            </fieldset>
+            <fieldset>
+                <legend>Choose Account Type(Required)</legend>
+                <label for="student">
+                    <input class="inline" name="account-type" id="student" type="radio" checked>Student
+                </label> 
+                <label for="teacher">
+                    <input class="inline" name="account-type" id="teacher" type="radio">Teacher
+                </label> 
+            </fieldset>
+            <fieldset>
+                <label for="pfp">Upload A pfp:
+                    <input name="pfp" id="pfp" type="file">
+                </label>
+                <label for="age">Input Your Age:
+                    <input name="age" id="age" type="number" min="13" max="120">
+                </label>
+                <label for="preferrer">How Did You Hear About Us!
+                  <select id="preferrer" name="preferrer">
+                    <option>(select one)</option>
+                    <option>Whatsapp</option>
+                    <option>Facebook</option>
+                    <option>TikTok</option>
+                    <option>Other</option>
+                  </select>
+                </label>
+                <label for="bio">Provide A Bio:
+                    <textarea placeholder="I like studying math...." id="bio" rows="3" cols="30" name="bio"></textarea>
+                </label>
+            </fieldset>
+            <label for="tnc">
+                <input class="inline" id="tnc" type="checkbox" name="tnc" required>I accept the <a href="gjfd">Terms And Conditions</a>
+            </label>
+            <input type="submit" value="Submit">
+        </form>
+    </body>
+</html>
